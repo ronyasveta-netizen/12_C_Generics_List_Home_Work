@@ -15,7 +15,8 @@ internal class Program
         Console.OutputEncoding = Encoding.Unicode;
         Console.InputEncoding = Encoding.Unicode;
         string s = "\U0001F531";
-        Console.WriteLine("\t" + s);
+        string s2 = "\U00002708";
+        Console.WriteLine("    " + s + " " + s2);
         Console.WriteLine(" welcome to test\n");
 
         MyList<int> li = new MyList<int>();
