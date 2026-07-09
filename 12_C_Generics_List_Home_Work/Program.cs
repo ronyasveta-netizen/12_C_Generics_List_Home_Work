@@ -12,6 +12,7 @@ internal class Program
     }
     private static void Main(string[] args)
     {
+        Console.WriteLine();
         Console.OutputEncoding = Encoding.Unicode;
         Console.InputEncoding = Encoding.Unicode;
         string s = "\U0001F531";
@@ -91,6 +92,7 @@ internal class Program
 
         Console.WriteLine("\n=== Clear ===");
         li.Clear();
-        Print(li, "Після Clear:");
+        Print(li, $"Після Clear Count: {li.Count} Capacity: {li.Capacity} :");
+        
     }
 }
